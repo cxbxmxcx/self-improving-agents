@@ -7,6 +7,8 @@ The repository implements **HelixAgent**, a general-knowledge agent with
 composable skills that evolves chapter by chapter from a static v0 RAG-plus-ReAct
 loop into a self-aware, self-improving production agent.
 
+> **Free video courses:** [AI Agents Explained for Students](https://micheal-lanham.com/courses/ai-agents-explained-for-students/) (starts 1 January 2027) and [Learn AI Filmmaking](https://micheal-lanham.com/courses/learn-ai-filmmaking/), on YouTube at [The Bearded AI Guy](https://www.youtube.com/@bearded-ai-guy).
+
 Spec version implemented: **0.3** (v0.2 artifact kinds and composition; v0.3 memory, scaffold, harness, and chapter renumbering amendments, SPEC §14).
 
 ## Layout
